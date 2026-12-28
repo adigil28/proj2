@@ -1,0 +1,446 @@
+html {
+	scroll-behavior: smooth; /* smooth scroll when u clcik a nav link */
+	scroll-padding-top: 40px; /* same height as nav */
+}
+
+.container {
+	width: 100vw; /* full width */
+	height: auto;
+}
+
+section {
+	position: relative; /* need this for absolute stuff insde */
+}
+
+/* typography */
+
+/* for headers + titles */
+h1 {
+	font-size: 4em;
+	color: white;
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%,-65%);
+}
+
+/* for subheaders */
+h2 {
+	font-size: 2em;
+	color: white;
+	position: absolute;
+	left: 50%;
+	transform: translateX(-50%); /* only moves sideways */
+	top: 32px;
+}
+
+/* for captions */
+h4 {
+	font-size: 1em;
+	color: white;
+	position: absolute;
+	left: 50%;
+	transform: translateX(-50%);
+	bottom: 40px;
+}
+
+/* navigation bar */
+.navigation {
+	width: 100vw;
+	height: 40px;
+	background: black;
+	position: fixed; /* nav stays put when scroling */
+	z-index: 1; /* keeps nav on top */
+}
+
+ul {
+	list-style: none;
+	margin-top: 10px;
+	margin-left: 20px;
+	margin-right: 20px;
+	font-size: 1.3em;
+}
+
+li {
+	float: right; /* links go right */
+	margin-left: 20px; /* space betwen links */
+}
+
+a {
+	color: white;
+	text-decoration: none; /* no underline */
+}
+
+li:last-child { /* last li = logo */
+	float: left; /* logo goes left */
+	margin-left: 0px;
+}
+
+
+/* home page css */
+
+.home { /* hero */
+	width: 100vw; /* full width */
+	height: 100vh; /* full height */
+	background: blue;
+}
+
+
+.one {
+	width: 1000px; /* fixed widht, not for hero */
+	height: 100vh;
+	background: red;
+	margin: auto; /* centers it */
+}
+
+.two { /* floral artists */
+	width: 1000px;
+	height: 100vh;
+	background: green;
+	margin: auto;
+}
+
+.three { /* events */
+	width: 1000px;
+	height: 600px;
+	background: orange;
+	margin: auto;
+}
+
+.four { /* plan ur visit */
+	width: 1000px;
+	height: 300px;
+	background: violet;
+	margin: auto;
+}
+
+.footer {
+	width: 100vw;
+	height: 100px;
+	background: black;
+}
+
+@font-face { /* title font, file is in fonts folder */
+	font-family: 'IM Fell Double Pica';
+	src: url("../fonts/im-fell-double-pica.woff2");
+}
+
+@font-face { /* regular text font */
+	font-family: 'Libre Franklin';
+	src: url("../fonts/libre-franklin.woff2");
+}
+
+body { /* default colors + text for whole site */
+	background: #0f1712;
+	color: #f5ecdc;
+	font-family: 'Libre Franklin';
+	font-size: 17px;
+	line-height: 28px;
+}
+.container { width: 100%; }
+
+.home, .one, .two, .three, .four, .footer { /* cancels the template colors, all dark green now */
+	width: 100%;
+	height: auto;
+	background: #0f1712;
+}
+.block { padding: 80px 0 80px 0; } /* space above + below each section */
+.green { background: #263629; } /* lighter green so sections alternate */
+
+.inner { /* keeps everything lined up, 1100 wide + centered */
+	width: 1100px;
+	margin: auto;
+}
+
+h1, h2 {
+	font-family: 'IM Fell Double Pica';
+	font-weight: normal;
+	color: #f5ecdc;
+	position: static; /* turns off template centering */
+	transform: none;
+}
+h1 { font-size: 80px; line-height: 90px; }
+
+h2 {
+	font-size: 48px;
+	line-height: 56px;
+	color: #c9aa6e;
+}
+p { margin-top: 16px; }
+
+.intro { /* bigger intro text */
+	font-family: 'IM Fell Double Pica';
+	font-size: 24px;
+	line-height: 34px;
+}
+.name { font-family: 'IM Fell Double Pica'; font-size: 26px; } /* artist + event names */
+
+.responds { /* pink line under names */
+	font-family: 'IM Fell Double Pica';
+	color: #ea7bae;
+	margin-top: 4px;
+}
+
+.small {
+	font-size: 14px;
+	margin-top: 4px;
+}
+.label { font-size: 14px; color: #c9aa6e; } /* little gold labels */
+
+.navigation {
+	width: 100%;
+	height: 60px;
+	background: #0f1712;
+	border-bottom: solid 1px #c9aa6e; /* thin gold line under nav */
+}
+
+ul {
+	width: 1100px;
+	margin: auto;
+	font-size: 16px;
+}
+li { margin-left: 40px; margin-top: 16px; }
+a { color: #f5ecdc; }
+
+.active { /* pink = page ur on */
+	color: #ea7bae;
+}
+.logo { font-family: 'IM Fell Double Pica'; font-size: 24px; }
+
+.button {
+	display: inline-block; /* so padding works on a link */
+	color: #0f1712;
+	background: #ea7bae;
+	border-radius: 24px; /* pill shape */
+	padding: 10px 24px 10px 24px;
+	margin-top: 32px;
+	transition: 0.4s;
+}
+.button:hover { background: #f5ecdc; transition: 0.4s; }
+
+.hero {
+	width: 100%;
+	height: 100vh;
+	background: url("../images/hero.jpg") no-repeat center;
+	background-size: cover; /* fills the whole area, crops extra */
+}
+
+.hero_text {
+	width: 1100px;
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%,-50%); /* centers it */
+}
+.page_title { padding: 140px 0 60px 0; } /* title area on the other pages */
+
+.columns {
+	display: flex; /* side by side */
+}
+.half { width: 520px; margin-right: 60px; } /* 2 halves, 520 + 60 gap + 520 = 1100 */
+.half:last-child { margin-right: 0px; } /* no gap after last one */
+.column { width: 275px; font-size: 15px; } /* footer columns */
+
+.row { /* hours + facts list */
+	font-family: 'IM Fell Double Pica';
+	font-size: 22px;
+	padding: 0 0 16px 0;
+	border-bottom: solid 1px #c9aa6e;
+}
+
+.row span {
+	font-family: 'Libre Franklin';
+	font-size: 17px;
+	float: right; /* time goes to the right */
+}
+
+.cards {
+	height: 426px; /* floats dont give height so set it here */
+	margin-top: 40px;
+}
+
+.card {
+	float: left; /* cards in a row */
+	width: 245px;
+	margin-right: 40px;
+}
+
+.card:last-child {
+	margin-right: 0px;
+}
+.cards_stagger { height: 486px; /* 60 taller bc of the lower cards */ }
+.lower { margin-top: 60px; /* pushes card down so row isnt flat */ }
+.arch { width: 245px; border-radius: 123px 123px 0 0; /* half of width = arch */ }
+
+.about_photo { /* big arch photo on events */
+	width: 400px;
+	border-radius: 200px 200px 0 0;
+}
+.pairing { position: relative; /* so flowers position from this box */ }
+.painting { width: 400px; margin-left: 120px; /* leaves room for flowers on the left */ }
+
+.flowers {
+	width: 270px;
+	border-radius: 135px 135px 0 0;
+	position: absolute; /* lets it sit on top of painting */
+	left: 0px;
+	top: 250px; /* how far down the flowers sit */
+}
+.pairing .responds { margin-left: 290px; /* moves caption past the flowers */ }
+
+.big_arch { /* artist page photos */
+	width: 520px;
+	border-radius: 240px 240px 0 0;
+}
+.palette_label { margin-top: 48px; }
+.palette { height: 60px; margin-top: 12px; } /* color strip */
+
+.swatch { /* 5 x 220 = 1100 */
+	float: left;
+	width: 220px;
+	height: 60px;
+}
+.shadow { background: #2c160b; } /* colors from warrior + lilies photos */
+
+.bark {
+	background: #643b16;
+}
+.wood { background: #9a6538; }
+.sand { background: #cb9666; }
+.light { background: #e6b68a; }
+
+.party {
+	width: 520px;
+	border-radius: 260px 0 0 0; 
+}
+.map { width: 400px; margin-top: 20px; }
+.event { padding: 16px 0 24px 0; border-bottom: solid 1px #c9aa6e; }
+.event div { margin-left: 200px; /* makes room for the date */ }
+
+.time {
+	float: left; 
+	font-family: 'IM Fell Double Pica';
+	font-size: 26px;
+	color: #c9aa6e;
+	width: 200px;
+}
+
+details { 
+	padding: 20px 0 20px 0;
+	border-bottom: solid 1px #c9aa6e;
+}
+
+summary {
+	font-family: 'IM Fell Double Pica';
+	font-size: 26px;
+	line-height: 34px;
+	list-style: none; /* hide default arrow */
+	cursor: pointer;
+	transition: 0.4s;
+}
+summary:hover { color: #ea7bae; transition: 0.4s; }
+
+summary::after {
+	content: "+"; /* plus when closed */
+	float: right;
+	color: #c9aa6e;
+}
+details[open] summary { color: #ea7bae; }
+details[open] summary::after { content: "-"; /* minus when open */ }
+
+.question { /* faq */
+	padding: 20px 0 20px 0;
+	border-bottom: solid 1px #c9aa6e;
+}
+
+.question h3 {
+	font-family: 'IM Fell Double Pica';
+	font-weight: normal;
+	font-size: 26px;
+	line-height: 34px;
+}
+.question span { float: right; color: #c9aa6e; }
+.pink { color: #ea7bae; }
+.footer { border-top: solid 1px #c9aa6e; padding: 60px 0 60px 0; }
+
+.footer_title { /* big footer title */
+	font-family: 'IM Fell Double Pica';
+	font-size: 80px;
+	line-height: 90px;
+}
+
+.column p {
+	margin-top: 4px;
+}
+
+@keyframes rise { /* fade in + move up */
+	0% { opacity: 0; top: 30px; }
+	100% { opacity: 1; top: 0px; }
+}
+
+.hero_text h1, .hero_text p, .hero_text .button, .page_title h1, .page_title p {
+	position: relative;
+	left: 0px;
+	top: 0px;
+	opacity: 0;
+	animation: rise 1s;
+	animation-fill-mode: forwards; /* stays visible after it ends */
+}
+.hero_text p, .page_title p { animation-delay: 0.4s; /* text comes in after title */ }
+.hero_text .button { animation-delay: 0.8s; /* button comes in last */ }
+
+@keyframes float { /* slow up + down */
+	0%,100% { top: 0px; }
+	50% { top: -12px; }
+}
+.about_photo { position: relative; animation: float 6s ease-in-out infinite; }
+
+.card {
+	position: relative;
+	top: 0px;
+	transition: 0.4s;
+}
+
+.card:hover { /* card lifts on hover */
+	top: -10px;
+	transition: 0.4s;
+}
+li a { transition: 0.4s; }
+li a:hover { color: #ea7bae; transition: 0.4s; }
+
+@keyframes slide { /* dropdown text slides in */
+	0% { opacity: 0; top: -15px; }
+	100% { opacity: 1; top: 0px; }
+}
+details[open] p { position: relative; animation: slide 0.4s; }
+
+.event_list {
+	position: relative; /* so hover photo positions from here */
+}
+
+.pick { /* event names you can hover */
+	margin-top: 16px;
+	cursor: pointer;
+	transition: 0.4s;
+}
+.pick:hover { color: #ea7bae; transition: 0.4s; }
+
+.pick_photo { /* photo that shows when u hover event */
+	position: absolute;
+	top: 0px;
+	right: 0px;
+	width: 520px;
+	height: 100%;
+	background: #0f1712; /* covers photo behind t*/
+	color: #f5ecdc;
+	font-family: 'Libre Franklin';
+	font-size: 17px;
+	opacity: 0; /* hidden til hover */
+	pointer-events: none; /*dont block mouse */
+	transition: 0.4s;
+}
+
+.pick:hover .pick_photo {
+	opacity: 1; /* shows it */
+	transition: 0.4s;
+}

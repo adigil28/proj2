@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+
+		<!-- CSS Files -->
+		<link rel="stylesheet" href="css/reset.css" />
+		<link rel="stylesheet" href="css/style.css" />
+	
+		<title>Floral artists</title>
+	
+	</head>
+
+	<body>
+
+		<!-- It is almost always a good idea to have a large div wrap out the entire contents of your html body. In this example, that div is "container" This will make placement of other HTML elements easier. -->
+
+		<div class="container">
+
+			 <!-- Navigation Bar  -->
+
+			  <!-- In order to build our nav bar, use lists. <ul> is basically the container of the list and <li> is a single element in the list.
+
+			  To insert a link in the nav bar, simply put an anchor tag <a> inside a <li>. 
+
+			  For the link's href, we use id's which is another CSS selector (ID uses "#" as opposed to a class's ".". This makes sure that clicking on a link will automatically sroll down to a specific section.
+
+			  Finally, notice how our HTML is divided used <section> instead of <div>.-->
+
+			<section class="navigation">
+				<ul>
+					<li><a href="https://tickets.artsmia.org/">Get tickets</a></li>
+					<li><a href="visit.html">Plan your visit</a></li>
+					<li><a href="events.html">Events</a></li>
+					<li><a class="active" href="artists.html">Floral artists</a></li>
+					<li><a href="index.html">Home</a></li>
+					<li><a class="logo" href="index.html">Art in Bloom</a></li>
+				</ul>
+			</section>
+
+			 <!-- Hero Image  -->
+			<section class="home" id="home">
+				<div class="page_title">
+					<div class="inner">
+						<h1>Floral artists</h1>
+					</div>
+				</div>
+			</section>
+
+			 <!-- First Section  -->
+			<section class="one" id="one">
+				<div class="block green">
+					<div class="inner">
+						<div class="cards">
+							<div class="card">
+								<img class="arch" src="images/thea.jpg" alt="Flowers by Thea Adams">
+								<p class="name">Thea Adams</p>
+								<p class="responds">Responds to Green River</p>
+								<p class="small">Gallery 354</p>
+							</div>
+							<div class="card">
+								<img class="arch" src="images/amy.jpg" alt="Flowers by Amy DeCook">
+								<p class="name">Amy DeCook</p>
+								<p class="responds">Responds to Pottery Lamp</p>
+								<p class="small">Gallery 215</p>
+							</div>
+							<div class="card">
+								<img class="arch" src="images/moira.jpg" alt="Flowers by Moira Donovan">
+								<p class="name">Moira Donovan</p>
+								<p class="responds">Responds to Guardian Lion, a pair</p>
+								<p class="small">Gallery 208</p>
+							</div>
+							<div class="card">
+								<img class="arch" src="images/tricia.jpg" alt="Flowers by Tricia Hardy">
+								<p class="name">Tricia Hardy</p>
+								<p class="responds">Responds to Catskill Mountain House</p>
+								<p class="small">Gallery 323</p>
+							</div>
+						</div>
+						<div class="cards">
+							<div class="card">
+								<img class="arch" src="images/lynn.jpg" alt="Flowers by Lynn Indihar">
+								<p class="name">Lynn Indihar</p>
+								<p class="responds">Responds to Autumn</p>
+								<p class="small">Gallery 251</p>
+							</div>
+							<div class="card">
+								<img class="arch" src="images/angie.jpg" alt="Flowers by Angie Koebler">
+								<p class="name">Angie Koebler</p>
+								<p class="responds">Responds to The Age of Bronze</p>
+								<p class="small">Gallery 355</p>
+							</div>
+							<div class="card">
+								<img class="arch" src="images/lauryn.jpg" alt="Flowers by Lauryn Magwaro">
+								<p class="name">Lauryn Magwaro</p>
+								<p class="responds">Responds to Ashura</p>
+								<p class="small">Gallery 252</p>
+							</div>
+							<div class="card">
+								<img class="arch" src="images/perry.jpg" alt="Flowers by Perry McGowan">
+								<p class="name">Perry McGowan</p>
+								<p class="responds">Responds to Portrait of Robert Koehler</p>
+								<p class="small">Gallery 302</p>
+							</div>
+						</div>
+						<a class="button" href="artist.html">See an artist page</a>
+					</div>
+				</div>
+			</section>
+
+			 <!-- Second Section  -->
+			<section class="two" id="two">
+			</section>
+
+			 <!-- Third Section  -->
+			<section class="three" id="three">
+			</section>
+
+			 <!-- Fourth Section  -->
+			<section class="four" id="four">
+				
+			</section>
+
+			 <!-- Fifth Section  -->
+			<section class="footer" id="five">
+				<div class="inner">
+					<p class="footer_title">Art in Bloom</p>
+					<div class="columns">
+						<div class="column">
+							<p class="label">Minneapolis Institute of Art</p>
+							<p>2400 Third Avenue South</p>
+							<p>Minneapolis, MN 55404</p>
+						</div>
+						<div class="column">
+							<p class="label">Museum hours</p>
+							<p>Tuesday to Sunday, 10am to 5pm</p>
+							<p>Thursday until 9pm</p>
+							<p>Closed Mondays</p>
+						</div>
+						<div class="column">
+							<p class="label">Follow Mia</p>
+							<p>Instagram</p>
+							<p>Facebook</p>
+							<p>TikTok</p>
+						</div>
+						<div class="column">
+							<p class="label">Get involved</p>
+							<p>Volunteer</p>
+							<p>Become a member</p>
+							<p>Newsletter</p>
+						</div>
+					</div>
+				</div>
+				
+			</section>
+
+		</div>
+
+	</body>
+
+</html>

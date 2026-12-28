@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+
+		<!-- CSS Files -->
+		<link rel="stylesheet" href="css/reset.css" />
+		<link rel="stylesheet" href="css/style.css" />
+	
+		<title>Plan your visit</title>
+	
+	</head>
+
+	<body>
+
+		<!-- It is almost always a good idea to have a large div wrap out the entire contents of your html body. In this example, that div is "container" This will make placement of other HTML elements easier. -->
+
+		<div class="container">
+
+			 <!-- Navigation Bar  -->
+
+			  <!-- In order to build our nav bar, use lists. <ul> is basically the container of the list and <li> is a single element in the list.
+
+			  To insert a link in the nav bar, simply put an anchor tag <a> inside a <li>. 
+
+			  For the link's href, we use id's which is another CSS selector (ID uses "#" as opposed to a class's ".". This makes sure that clicking on a link will automatically sroll down to a specific section.
+
+			  Finally, notice how our HTML is divided used <section> instead of <div>.-->
+
+			<section class="navigation">
+				<ul>
+					<li><a href="https://tickets.artsmia.org/">Get tickets</a></li>
+					<li><a class="active" href="visit.html">Plan your visit</a></li>
+					<li><a href="events.html">Events</a></li>
+					<li><a href="artists.html">Floral artists</a></li>
+					<li><a href="index.html">Home</a></li>
+					<li><a class="logo" href="index.html">Art in Bloom</a></li>
+				</ul>
+			</section>
+
+			 <!-- Hero Image  -->
+			<section class="home" id="home">
+				<div class="page_title">
+					<div class="inner">
+						<h1>Plan your visit</h1>
+						<p class="intro">Art in Bloom is free and open to everyone.</p>
+					</div>
+				</div>
+			</section>
+
+			 <!-- First Section  -->
+			<section class="one" id="one">
+				<div class="block green">
+					<div class="inner">
+						<h2>Festival hours</h2>
+						<p class="row">Thursday, April 22 <span>10am to 9pm</span></p>
+						<p class="row">Friday, April 23 <span>10am to 7pm</span></p>
+						<p class="row">Saturday, April 24 <span>10am to 7pm</span></p>
+						<p class="row">Sunday, April 25 <span>10am to 5pm</span></p>
+					</div>
+				</div>
+			</section>
+
+			 <!-- Second Section  -->
+			<section class="two" id="two">
+				<div class="block">
+					<div class="inner columns">
+						<div class="half">
+							<h2>Getting here</h2>
+							<img class="map" src="images/map.jpg" alt="Map of the streets around Mia">
+							<p><a class="button" href="https://www.google.com/maps/search/?api=1&query=Minneapolis+Institute+of+Art">Get directions</a></p>
+						</div>
+						<div class="half">
+							<details>
+								<summary>Address</summary>
+								<p>2400 Third Avenue South, Minneapolis, MN 55404. The main entrance is on Third Avenue.</p>
+							</details>
+							<details>
+								<summary>Parking</summary>
+								<p>The ramp is $25 a day and the surface lots are $20. Valet is $30, or $5 with a disability permit. Credit card only.</p>
+							</details>
+							<details>
+								<summary>Coat Check</summary>
+								<p>Self-serve, first come, first served. Bags bigger than 15 x 15 inches have to be checked.</p>
+							</details>
+							<details>
+								<summary>Public Tours</summary>
+								<p>Free tours start in the Rotunda, no sign up needed. Thursday to Saturday at 2:15, 3:15 and 4:15pm. Sunday at 1:15 and 2:15pm.</p>
+							</details>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			 <!-- Third Section  -->
+			<section class="three" id="three">
+			</section>
+
+			 <!-- Fourth Section  -->
+			<section class="four" id="four">
+				<div class="block green">
+					<div class="inner">
+						<h2>Frequently asked questions:</h2>
+
+						<div class="question">
+							<h3 class="pink">Do I need a ticket to see the arrangements? <span>-</span></h3>
+							<p>No. Viewing Art in Bloom is free during museum hours. Only Party in Bloom and the floral workshops need tickets.</p>
+						</div>
+						<div class="question">
+							<h3>Can I take photos? <span>+</span></h3>
+						</div>
+						<div class="question">
+							<h3>How long should I plan to stay? <span>+</span></h3>
+						</div>
+						<div class="question">
+							<h3>Can I touch the flowers? <span>+</span></h3>
+						</div>
+					</div>
+				</div>
+				
+			</section>
+
+			 <!-- Fifth Section  -->
+			<section class="footer" id="five">
+				<div class="inner">
+					<p class="footer_title">Art in Bloom</p>
+					<div class="columns">
+						<div class="column">
+							<p class="label">Minneapolis Institute of Art</p>
+							<p>2400 Third Avenue South</p>
+							<p>Minneapolis, MN 55404</p>
+						</div>
+						<div class="column">
+							<p class="label">Museum hours</p>
+							<p>Tuesday to Sunday, 10am to 5pm</p>
+							<p>Thursday until 9pm</p>
+							<p>Closed Mondays</p>
+						</div>
+						<div class="column">
+							<p class="label">Follow Mia</p>
+							<p>Instagram</p>
+							<p>Facebook</p>
+							<p>TikTok</p>
+						</div>
+						<div class="column">
+							<p class="label">Get involved</p>
+							<p>Volunteer</p>
+							<p>Become a member</p>
+							<p>Newsletter</p>
+						</div>
+					</div>
+				</div>
+				
+			</section>
+
+		</div>
+
+	</body>
+
+</html>
